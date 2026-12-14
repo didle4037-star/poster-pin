@@ -22,7 +22,7 @@ Poster Pin is part of **Print & Pin**. It can be used on its own or together wit
 - Convert the results to a mesh when the arrangement is finished.
 - Keep each pin as a Geometry Nodes modifier on its own `<plane>_Posters` object, then apply, remove or re-add it later.
 - Add a default masking-tape strip at the 3D cursor and use it on the posters.
-- Select a pin's posters for Batch Export, or export them as FBX straight into an Unreal project's Content folder.
+- Select a pin's posters for Batch Export, or export them as FBX straight into an Unreal project's Content folder (needs the Super Duper Batch Exporter add-on with its Unreal link).
 
 ## Version and compatibility
 
