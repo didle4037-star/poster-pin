@@ -20,11 +20,14 @@ Poster Pin is part of **Print & Pin**. It can be used on its own or together wit
 - Place or grab individual posters interactively, then move, rotate, and scale them.
 - Add tape, pins, and clips; control placement areas with painting tools.
 - Convert the results to a mesh when the arrangement is finished.
+- Keep each pin as a Geometry Nodes modifier on its own `<plane>_Posters` object, then apply, remove or re-add it later.
+- Add a default masking-tape strip at the 3D cursor and use it on the posters.
+- Select a pin's posters for Batch Export, or export them as FBX straight into an Unreal project's Content folder (needs the Super Duper Batch Exporter add-on with its Unreal link).
 
 ## Version and compatibility
 
 - Author: **G_ni**
-- Version in the add-on metadata: **1.41.0**
+- Version in the add-on metadata: **1.59.0**
 - Minimum Blender version declared by the package: **5.2.0**
 - UI languages: **English / 한국어**
 
@@ -32,7 +35,7 @@ The declared Blender version is taken from the source metadata; it is not a comp
 
 ## Installation
 
-1. Open this repository's **Releases** and download **`Poster_Pin_v1.41.zip`**.
+1. Open this repository's **Releases** and download **`Poster_Pin_v1.59.zip`**.
 2. In Blender, open **Edit → Preferences → Add-ons** and choose **Install from Disk** from the menu.
 3. Select the downloaded file and enable **Print & Pin · Poster Pin**.
 4. In the 3D Viewport, press **N** to open the sidebar and choose **Poster Pin**.
